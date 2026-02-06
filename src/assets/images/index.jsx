@@ -1,0 +1,16 @@
+import Img1 from "./Img1.png"
+import Img2 from "./Img2.png"
+import Img3 from "./Img3.png"
+import Img4 from "./Img4.png"
+import Img5 from "./Img5.png"
+import Img6 from "./Img6.png"
+import Img7 from "./Img7.png"
+import Img8 from "./Img8.png"
+import Img9 from "./Img9.png"
+import Img10 from "./Img10.png"
+import CaruselImg1  from "./caruselImg.jpg"
+import CaruselImg2  from "./CaruselImg2.jpg"
+import CaruselImg3  from "./CaruselImg3.jpg"
+import CaruselImg4  from "./CaruselImg4.jpeg"
+
+export {Img1,Img2 , Img3 , Img6 , Img4,Img5 ,Img7 , Img8 ,Img9 ,Img10,CaruselImg1,CaruselImg2,CaruselImg3,CaruselImg4} 
